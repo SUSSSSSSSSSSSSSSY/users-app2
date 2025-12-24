@@ -1,11 +1,12 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { UserGreetingComponent } from './user-greeting/user-greeting.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [UserGreetingComponent],
+  template: `<app-user-greeting />`,
 })
 export class AppComponent {
   title = 'users-app';

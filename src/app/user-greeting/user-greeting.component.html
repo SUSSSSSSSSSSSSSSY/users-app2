@@ -1,0 +1,23 @@
+
+<h2 *ngIf="isLoggedIn">
+  Привет, {{ username | exclamation }}
+</h2>
+
+
+<button (click)="changeName()">Изменить имя</button>
+
+<hr>
+
+
+<input type="text" [(ngModel)]="username" placeholder="Введите имя">
+
+
+<h3>Список пользователей:</h3>
+<ul>
+  <li *ngFor="let user of users">
+    {{ user }}
+  </li>
+</ul>
+
+
+<button (click)="addUser()">Добавить пользователя</button>
